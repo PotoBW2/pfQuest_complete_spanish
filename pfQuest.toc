@@ -1,23 +1,15 @@
 ## Interface: 11200
 ## Title: |cff33ffccpf|cffffffffQuest
-## Author: Shagu
+## Author: Shagu, txtsd, Rivi
 ## Notes: A Questhelper and Database
 ## Notes-ruRU: Облегченный помощник заданий и база данных
 ## Notes-esES: Una ayuda para hacer misiones y una base de datos - Traduccion por PotoBW
-## Version: 7.0.2
+## Version: 8.0.51
 ## OptionalDeps: pfUI
-## SavedVariables: pfQuest_questcache
+## SavedVariables: pfQuest_questcache, pfQuest_global
 ## SavedVariablesPerCharacter: pfQuest_config, pfBrowser_fav, pfQuest_history, pfQuest_colors, pfQuest_server, pfQuest_track
 
 init\data.xml
 init\enUS.xml
-init\koKR.xml
-init\frFR.xml
-init\deDE.xml
-init\zhCN.xml
-init\zhTW.xml
 init\esES.xml
-init\ruRU.xml
-init\ptBR.xml
-
 init\addon.xml

@@ -9,7 +9,7 @@ local locales = {
     ["|cff33ffcc<Ctrl-Click>|r Show Map / Toggle Color\n|cff33ffcc<Shift-Click>|r Hide Nodes"] = "|cff33ffcc<Ctrl-Clique>|r Mostrar Mapa / Alterar Cor\n|cff33ffcc<Shift-Clique>|r Ocultar Nós",
     ["|cff33ffcc<Ctrl-Click>|r Show Map / Toggle Color\n|cff33ffcc<Shift-Click>|r Mark As Done"] = "|cff33ffcc<Ctrl-Clique>|r Mostrar Mapa / Alterar Cor\n|cff33ffcc<Shift-Clique>|r Marcar como Concluído",
     ["|cff33ffccpf|cffffffffQuest: Tracker is now hidden. Type `/db tracker` to show."] = "|cff33ffccpf|cffffffffQuest: Rastreador foi ocultado. Digite `/db tracker` para mostrar.",
-    ["|cff33ffccpf|rQuest: New version available! Have a look at http://shagu.org !"] = "|cff33ffccpf|rQuest: Nova versão disponível! Veja em http://shagu.org !",
+    ["|cff33ffccpf|rQuest: New version available! Download it from https://github.com/rivi-s/pfQuest"] = "|cff33ffccpf|rQuest: Nova versão disponível! Baixe em https://github.com/rivi-s/pfQuest",
     ["Clean"] = "Limpar",
     ["Clean Database Results"] = "Limpar Resultados da Busca",
     ["Clean Map"] = "Limpar Mapa",
@@ -148,7 +148,7 @@ local locales = {
     ["Show Help On Tooltips"] = "Mostrar Ajuda na Ferramenta de Dicas",
     ["Show herbs with an appropriate skill level for your character"] = "Mostrar ervas com um nível de habilidade adequado ao seu personagem",
     ["Show herbs with skill range of [min] to [max]"] = "Mostrar ervas com nível de habilidade de [min] a [max]",
-    ["Show Level On Quest Log"] =  "Mostrar Nível no Registro de Missões",
+    ["Show Level On Quest Log"] = "Mostrar Nível no Registro de Missões",
     ["Show Level On Quest Tracker"] = "Mostrar Nível no Rastreador de Missões",
     ["Show map tracker"] = "Mostrar rastreador no mapa",
     ["Show mines with an appropriate skill level for your character"] = "Mostrar minérios com um nível de habilidade adequado ao seu personagem",
@@ -202,7 +202,7 @@ local locales = {
     ["|cff33ffcc<Ctrl-Click>|r Show Map / Toggle Color\n|cff33ffcc<Shift-Click>|r Hide Nodes"] = nil,
     ["|cff33ffcc<Ctrl-Click>|r Show Map / Toggle Color\n|cff33ffcc<Shift-Click>|r Mark As Done"] = nil,
     ["|cff33ffccpf|cffffffffQuest: Tracker is now hidden. Type `/db tracker` to show."] = nil,
-    ["|cff33ffccpf|rQuest: New version available! Have a look at http://shagu.org !"] = nil,
+    ["|cff33ffccpf|rQuest: New version available! Download it from https://github.com/rivi-s/pfQuest"] = nil,
     ["Clean"] = nil,
     ["Clean Database Results"] = nil,
     ["Clean Map"] = nil,
@@ -393,7 +393,7 @@ local locales = {
     ["|cff33ffcc<Ctrl-Click>|r Show Map / Toggle Color\n|cff33ffcc<Shift-Click>|r Hide Nodes"] = nil,
     ["|cff33ffcc<Ctrl-Click>|r Show Map / Toggle Color\n|cff33ffcc<Shift-Click>|r Mark As Done"] = nil,
     ["|cff33ffccpf|cffffffffQuest: Tracker is now hidden. Type `/db tracker` to show."] = nil,
-    ["|cff33ffccpf|rQuest: New version available! Have a look at http://shagu.org !"] = nil,
+    ["|cff33ffccpf|rQuest: New version available! Download it from https://github.com/rivi-s/pfQuest"] = nil,
     ["Clean"] = nil,
     ["Clean Database Results"] = nil,
     ["Clean Map"] = nil,
@@ -584,7 +584,7 @@ local locales = {
     ["|cff33ffcc<Ctrl-Click>|r Show Map / Toggle Color\n|cff33ffcc<Shift-Click>|r Hide Nodes"] = nil,
     ["|cff33ffcc<Ctrl-Click>|r Show Map / Toggle Color\n|cff33ffcc<Shift-Click>|r Mark As Done"] = nil,
     ["|cff33ffccpf|cffffffffQuest: Tracker is now hidden. Type `/db tracker` to show."] = nil,
-    ["|cff33ffccpf|rQuest: New version available! Have a look at http://shagu.org !"] = nil,
+    ["|cff33ffccpf|rQuest: New version available! Download it from https://github.com/rivi-s/pfQuest"] = nil,
     ["Clean"] = nil,
     ["Clean Database Results"] = nil,
     ["Clean Map"] = nil,
@@ -776,7 +776,7 @@ local locales = {
     ["|cff33ffcc<Ctrl-Click>|r Show Map / Toggle Color\n|cff33ffcc<Shift-Click>|r Hide Nodes"] = "|cff33ffcc<Ctrl-单击>|r 显示地图/切换颜色\n|cff33ffcc<Shift-单击>|r 隐藏节点",
     ["|cff33ffcc<Ctrl-Click>|r Show Map / Toggle Color\n|cff33ffcc<Shift-Click>|r Mark As Done"] = "|cff33ffcc<Ctrl-单击>|r 显示地图/切换颜色\n|cff33ffcc<Shift-单击>|r 标记任务为已完成",
     ["|cff33ffccpf|cffffffffQuest: Tracker is now hidden. Type `/db tracker` to show."] = "|cff33ffccpf|cffffffffQuest: 任务追踪器已关闭。通过输入`/db tracker`以再次显示。",
-    ["|cff33ffccpf|rQuest: New version available! Have a look at http://shagu.org !"] = "|cff33ffccpf|rQuest: 新版本已上线！请到http://shagu.org查看！",
+    ["|cff33ffccpf|rQuest: New version available! Download it from https://github.com/rivi-s/pfQuest"] = "|cff33ffccpf|rQuest: 新版本已上线！请到 https://github.com/rivi-s/pfQuest 下载！",
     ["Clean"] = "清空",
     ["Clean Database Results"] = "清空数据库",
     ["Clean Map"] = "清空地图标记",
@@ -969,7 +969,7 @@ local locales = {
     ["|cff33ffcc<Ctrl-Click>|r Show Map / Toggle Color\n|cff33ffcc<Shift-Click>|r Hide Nodes"] = "|cff33ffcc<Ctrl-單擊>|r 顯示地圖/切換顏色\n|cff33ffcc<Shift-單擊>|r 隱藏節點",
     ["|cff33ffcc<Ctrl-Click>|r Show Map / Toggle Color\n|cff33ffcc<Shift-Click>|r Mark As Done"] = "|cff33ffcc<Ctrl-單擊>|r 顯示地圖/切換顏色\n|cff33ffcc<Shift-單擊>|r 標記任務為已完成",
     ["|cff33ffccpf|cffffffffQuest: Tracker is now hidden. Type `/db tracker` to show."] = "|cff33ffccpf|cffffffffQuest: 任務追蹤器已關閉。通過輸入`/db tracker`以再次顯示。",
-    ["|cff33ffccpf|rQuest: New version available! Have a look at http://shagu.org !"] = "|cff33ffccpf|rQuest: 新版本已上線！請到http://shagu.org查看！",
+    ["|cff33ffccpf|rQuest: New version available! Download it from https://github.com/rivi-s/pfQuest"] = "|cff33ffccpf|rQuest: 新版本已上線！請到 https://github.com/rivi-s/pfQuest 下載！",
     ["Clean"] = "清空",
     ["Clean Database Results"] = "清空數據庫",
     ["Clean Map"] = "清空地圖標記",
@@ -1373,7 +1373,7 @@ local locales = {
     ["|cff33ffcc<Ctrl-Click>|r Show Map / Toggle Color\n|cff33ffcc<Shift-Click>|r Hide Nodes"] = "|cff33ffcc<Ctrl-Клик>|r Показать карту / Переключить цвет\n|cff33ffcc<Shift-Клик>|r Скрыть узлы",
     ["|cff33ffcc<Ctrl-Click>|r Show Map / Toggle Color\n|cff33ffcc<Shift-Click>|r Mark As Done"] = "|cff33ffcc<Ctrl-Клик>|r Показать карту / Переключить цвет\n|cff33ffcc<Shift-Клик>|r Отметить как выполненное",
     ["|cff33ffccpf|cffffffffQuest: Tracker is now hidden. Type `/db tracker` to show."] = "|cff33ffccpf|cffffffffQuest: Трекер скрыт. Введите `/db tracker`, чтобы показать его.",
-    ["|cff33ffccpf|rQuest: New version available! Have a look at http://shagu.org !"] = "|cff33ffccpf|rQuest: Доступна новая версия! Посмотрите на http://shagu.org !",
+    ["|cff33ffccpf|rQuest: New version available! Download it from https://github.com/rivi-s/pfQuest"] = "|cff33ffccpf|rQuest: Доступна новая версия! Загрузите её с https://github.com/rivi-s/pfQuest",
     ["Clean"] = "Очистить",
     ["Clean Database Results"] = "Очистить результаты базы данных",
     ["Clean Map"] = "Очистить карту",
@@ -1556,8 +1556,10 @@ local locales = {
   },
 }
 
-pfQuest_Loc = setmetatable(locales[GetLocale()] or {}, { __index = function(tab,key)
- local value = tostring(key)
- rawset(tab,key,value)
- return value
-end})
+pfQuest_Loc = setmetatable(locales[GetLocale()] or {}, {
+  __index = function(tab, key)
+    local value = tostring(key)
+    rawset(tab, key, value)
+    return value
+  end,
+})

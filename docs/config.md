@@ -34,6 +34,10 @@ Si se selecciona, se mostrarán los nodos en el minimapa.
 
 Default=1
 
+## ["actualización del minimapa"]
+Controla la frecuencia con la que se reposicionan los marcadores del minimapa durante el movimiento. `smooth` mantiene el comportamiento original de alta frecuencia de actualización y es la opción predeterminada. `balanced` reduce las actualizaciones en niveles de zoom más amplios. `performance` las reduce aún más en zonas densas o en hardware de menor rendimiento.
+Default="smooth"
+
 ## ["botones del registro de misiones"]
 Si se selecciona, en el registro de misiones aparecerán botones para mostrar, limpiar y restablecer los nodos. 
 
